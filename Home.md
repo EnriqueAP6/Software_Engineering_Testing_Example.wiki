@@ -149,3 +149,5 @@ Este test suite podría reducir la cantidad de pruebas que comprende porque la 5
 |8º|25|false|true|
 |9º|70|true|true|
 |10º|25|false|false|
+
+# 9. Comentario sobre los resultados del apartado 4, 5 y 6
