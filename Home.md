@@ -116,3 +116,5 @@ Aparece, de entre todas las opciones, el siguiente test suite:
 |5º|70|true|false|
 |6º|70|true|true|
 
+# 8. Conjunto de pruebas para la cobertura ***MC/DC*** 
+
