@@ -107,47 +107,47 @@ Con este conjunto de pruebas, se habría utilizado todo par de valores entre las
 Como este nivel de cobertura se alcanza cuando todo conjunto de condiciones encontrado en el fragmento de código estudiado se evalúa a **true** y **false**, basta con seleccionar dos casos de prueba (cada uno devolviendo uno de esos valores) para cada bloque condicional que existente. Por tanto, al haberse definido 6 de ellos, habrá (6 x 2) **12 pruebas** como máximo. Sin embargo, debido a que el método pedido se fundamenta en 6 bloques condicionales, basados en operaciones lógicas AND entre los valores representados por las tres variables identificadas, y como entre una decisión impar y su posterior sólo cambia la evaluación de una variable (ocurre de la 1º a la 2º, de la 3º a la 4º y de la 5º a la 6º); únicamente serían estríctamente necesarias 6 pruebas (la prueba que hace verdadera la decisión impar hace lo opuesto para la par y viceversa). 
 
 Aparece, de entre todas las opciones, el siguiente test suite:
-|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
-| :-: | :-: | :-: | :-: |
-|1º|15|false|false|
-|2º|15|false|true|
-|3º|25|true|false|
-|4º|25|true|true|
-|5º|70|true|false|
-|6º|70|true|true|
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|*DECISIÓN(ES)*|*EVALUACIÓN(ES) DECISIÓN*|
+| :-: | :-: | :-: | :-: | :-: | :-: |
+|1º|15|false|false|1 y 2|true y false|
+|2º|15|false|true|1 y 2|false y true|
+|3º|25|true|false|3 y 4|true y false|
+|4º|25|true|true|3 y 4|false y true|
+|5º|70|true|false|5 y 6|true y false|
+|6º|70|true|true|5 y 6|false y true|
 
 # 8. Conjunto de pruebas para la cobertura ***MC/DC*** 
 
 Este nivel de cobertura se alcanza cuando cada posible valor de una condición determina la salida de la decisión al menos una vez. Como en el método pedido las 6 decisiones que lo estructuran se basan en operaciones lógicas AND entre las 3 variables identificadas, bastará con escoger los casos de prueba en los que las tres condiciones se evalúen a verdadero y falso simultáneamente (en esas situaciones todas las condiciones son dominantes, es decir, influyen en el resultado de la operación lógica). Esto se debe a que una operación AND es verdadera sólo cuando todos sus operandos lo son; y falsa cuando alguno lo es. En resumen, necesitamos dos pruebas por cada decisión, haciendo un total de **12 diferentes** como máximo.
 
 Aparece, de entre todas las opciones, el siguiente test suite (cada decisión viene representada por una pareja de pruebas colocadas en orden):
-|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
-| :-: | :-: | :-: | :-: |
-|1º|15|false|false|
-|2º|25|true|true|
-|3º|15|false|true|
-|4º|25|true|false|
-|5º|25|true|false| ---
-|6º|70|false|true|
-|7º|25|true|true| ---
-|8º|70|false|false|
-|9º|70|true|false|
-|10º|25|false|true|
-|11º|70|true|true|
-|12º|25|false|false|
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|*DECISIÓN*|*EVALUACIÓN(ES) DECISIÓN*|
+| :-: | :-: | :-: | :-: | :-: | :-: |
+|1º|15|false|false|1|true|
+|2º|25|true|true|1|false|
+|3º|15|false|true|2|true|
+|4º|25|true|false|2|false|
+|5º|25|true|false|3|true|
+|6º|70|false|true|3|false|
+|7º|25|true|true|4|true|
+|8º|70|false|false|4|false|
+|9º|70|true|false|5|true|
+|10º|25|false|true|5|false|
+|11º|70|true|true|6|true|
+|12º|25|false|false|6|false|
 
 Este test suite podría reducir la cantidad de pruebas que comprende porque la 5º es idéntica a la 4º y la 7º a la 2º (pueden eliminarse). El resultado final es:
-|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
-| :-: | :-: | :-: | :-: |
-|1º|15|false|false|
-|2º|25|true|true|
-|3º|15|false|true|
-|4º|25|true|false|
-|5º|70|false|true|
-|6º|70|false|false|
-|7º|70|true|false|
-|8º|25|false|true|
-|9º|70|true|true|
-|10º|25|false|false|
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|*DECISIÓN*|*EVALUACIÓN DECISIÓN*|
+| :-: | :-: | :-: | :-: | :-: | :-: |
+|1º|15|false|false|1|true|
+|2º|25|true|true|1 y 4|false y true|
+|3º|15|false|true|2|true|
+|4º|25|true|false|2 y 3|false y true|
+|6º|70|false|true|3|false|
+|8º|70|false|false|4|false|
+|9º|70|true|false|5|true|
+|10º|25|false|true|5|false|
+|11º|70|true|true|6|true|
+|12º|25|false|false|6|false|
 
 # 9. Comentario sobre los resultados del apartado 4, 5 y 6
