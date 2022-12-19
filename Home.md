@@ -49,7 +49,7 @@ De esa forma como **edad** posee 13 distintos valores, **trabaja** 2 e **indepen
 
 # 5. Conjunto de pruebas para la cobertura ***each use*** 
 
-Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determinada por la máxima cantidad de valores que una variable puede representar, por lo que habrá 13 diferentes. Esto se debe a que en ***each use*** deben utilizarse todos los valores definidos para las variables identificadas al menos en una ocasión. Aparecen las siguientes pruebas:
+Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determinada por la máxima cantidad de valores que una variable puede representar, por lo que habrá **13 diferentes**. Esto se debe a que en ***each use*** deben utilizarse todos los valores definidos para las variables identificadas al menos en una ocasión. Aparece, de entre todas las opciones, el siguiente test suite:
 
 |*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
 | :-: | :-: | :-: | :-: |
@@ -67,3 +67,13 @@ Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determina
 |12|24|false|true|
 |13|26|false|true|
 
+# 6. Conjunto de pruebas para la cobertura ***pairwise*** 
+
+Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determinada por el producto de la primera máxima cantidad de valores que una variable puede representar por la segunda, por lo que habrá (13 x 2) **26 diferentes**. Esto se debe a que en ***each use*** deben utilizarse todos los valores definidos para las variables identificadas al menos en una ocasión. Aparece, de entre todas las opciones, el siguiente test suite:
+
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
+| :-: | :-: | :-: | :-: |
+|1||||
+|1||||
+|1||||
+|1||||
