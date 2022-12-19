@@ -45,4 +45,25 @@ Debido a los tipos de variable que son requeridos en este problema (enteros y bo
 # 4. Número máximo posible de casos de prueba
 
 El total de casos de prueba que pueden generarse teniendo en cuenta la tabla y apartado anteriores, depende de la cantidad de combinaciones que sean  viables empleando los valores seleccionados. Esto puede calcularse mediante el producto de la cantidad de valores que pueden representar las distintas variables identificadas. 
-De esa forma como **edad** posee 13 distintos valores, **trabaja** 2 e **independizado** 2, llegamos a que existen **(13 x 2 x 2 ) = 52 combinaciones**. 
+De esa forma como **edad** posee 13 distintos valores, **trabaja** 2 e **independizado** 2, llegamos a que existen **(13 x 2 x 2 ) = 52 combinaciones**.
+
+# 5. Conjunto de pruebas para la cobertura ***each use*** 
+
+Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determinada por la máxima cantidad de valores que una variable puede representar, por lo que habrá 13 diferentes. Esto se debe a que en ***each use*** deben utilizarse todos los valores definidos para las variables identificadas al menos en una ocasión. Aparecen las siguientes pruebas:
+
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
+| :-: | :-: | :-: | :-: |
+|1|-4|true|false|
+|2|15|true|false|
+|3|23|true|false|
+|4|70|true|false|
+|5|0|true|false|
+|6|18|true|false|
+|7|25|true|false|
+|8|-1|false|true|
+|9|1|false|true|
+|10|17|false|true|
+|11|19|false|true|
+|12|24|false|true|
+|13|26|false|true|
+
