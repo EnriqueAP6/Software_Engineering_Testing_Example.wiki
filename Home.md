@@ -5,7 +5,7 @@
     algoritmo String devuelveTipoCuenta (Cliente cliente, int edad, boolean trabaja, boolean independizado)
     {
 	  
-        si cliente.setEdad(edad) lanza excepción EdadNoEntero
+        si cliente.setEdad(edad) lanza excepción EdadNoValida
 		mostrar(mensajeError)
         si no
 		cliente.setTrabaja(trabaja);
@@ -34,5 +34,10 @@
 
 ## 3. Valores de prueba para las variables anteriores
 
+|**PARÁMETRO**|**CLASES DE EQUIVALENCIA**|**VALORES SELECCIONADOS DE CLASES DE EQUIVALENCIA**|**VALORES LÍMITE (VARIANTE LIGERA)**|**VALORES LÍMITE (VARIANTE PESADA)**|**VALORES SELECCIONADOS POR CONJETURA DE ERRORES**|
+| :-: | :-: | :-: | :-: | :-: | :-: |
+|**edad**|(-∞,0) [0,18) [18,25] (25,+∞)|-4, 15, 23, 70|||---|
+|**trabaja**|[Cliente estudia aún] [Cliente ya trabaja]|true, false|---|---|---|
+|**independizado**|[Cliente vive con sus padres] [Cliente vive de forma independiente]|true, false|---|---|---|
 
 
