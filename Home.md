@@ -1,6 +1,6 @@
-Welcome to the -ISO2-2022-B05-P3 wiki!
-#RESOLUCIÓN DEL PROBLEMA
-## PSEUDOCÓDIGO DEL MÉTODO IDENTIFICADO
+# RESOLUCIÓN DEL PROBLEMA
+
+## Pseudocódigo del método identificado
       
     algoritmo String devuelveTipoCuenta (Cliente cliente, int edad, boolean trabaja, boolean independizado)
     {
