@@ -24,3 +24,11 @@
 		si cliente.getEdad() > 25 y cliente.getTrabaja() == true y cliente.getIndependizado() == true
 			devolver(“Cuenta Bienvenido a la Vida Adulta”)
     }
+
+
+## Variables a tener en cuenta
+
+* **edad**: Representa los años que tendrá o se le asignarán a la instancia de clase Cliente también introducida como parámetro del método estudiado.
+* **trabaja**: Definirá mediante un valor booleano (verdadero o falso) si la instancia de clase Cliente también introducida como parámetro del método estudiado ha superado la etapa académica y entrado al mundo laboral para alguna empresa.
+* **independizado**: A través de otro valor booleano, hará visible si la instancia de clase Cliente también introducida como parámetro del método estudiado continúa conviviendo con sus progenitores o lo hace de forma independiente a ellos.
+
