@@ -53,18 +53,18 @@ Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determina
 
 |*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
 | :-: | :-: | :-: | :-: |
-|1|-4|true|false|
-|2|15|true|false|
-|3|23|true|false|
-|4|70|true|false|
-|5|0|true|false|
-|6|18|true|false|
-|7|25|true|false|
-|8|-1|false|true|
-|9|1|false|true|
-|10|17|false|true|
-|11|19|false|true|
-|12|24|false|true|
+|1º|-4|true|false|
+|2º|15|true|false|
+|3º|23|true|false|
+|4º|70|true|false|
+|5º|0|true|false|
+|6º|18|true|false|
+|7º|25|true|false|
+|8º|-1|false|true|
+|9º|1|false|true|
+|10º|17|false|true|
+|11º|19|false|true|
+|12º|24|false|true|
 |13|26|false|true|
 
 # 6. Conjunto de pruebas para la cobertura ***pairwise*** 
