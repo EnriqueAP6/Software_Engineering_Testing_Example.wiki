@@ -36,8 +36,8 @@
 
 |**PARÁMETRO**|**CLASES DE EQUIVALENCIA**|**VALORES SELECCIONADOS DE CLASES DE EQUIVALENCIA**|**VALORES LÍMITE (VARIANTE LIGERA)**|**VALORES LÍMITE (VARIANTE PESADA)**|**VALORES SELECCIONADOS POR CONJETURA DE ERRORES**|
 | :-: | :-: | :-: | :-: | :-: | :-: |
-|**edad**|(-∞,0) [0,18) [18,25] (25,+∞)|-4, 15, 23, 70|||---|
+|**edad**|(-∞,0) [0,18) [18,25] (25,+∞)|-4, 15, 23, 70|0, 18, 25|-1, 1, 17, 19, 24, 26|---|
 |**trabaja**|[Cliente estudia aún] [Cliente ya trabaja]|true, false|---|---|---|
 |**independizado**|[Cliente vive con sus padres] [Cliente vive de forma independiente]|true, false|---|---|---|
 
-
+Debido a los tipos de variable que son requeridos en este problema (enteros y booleanos, no es posible la inserción de valores de prueba obtenidos por conjetura de errores. Por ejemplo, las últimas dos variables sólo permiten albergar dos valores; y a pesar de que la primera sí posea infinitos, con la creación de clases de equivalencia y la toma de sus valores límite no es posible hallar alguno que intuyamos pueda causar un comportamiento erróneo en el sistema.
