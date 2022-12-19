@@ -118,3 +118,34 @@ Aparece, de entre todas las opciones, el siguiente test suite:
 
 # 8. Conjunto de pruebas para la cobertura ***MC/DC*** 
 
+Este nivel de cobertura se alcanza cuando cada posible valor de una condición determina la salida de la decisión al menos una vez. Como en el método pedido las 6 decisiones que lo estructuran se basan en operaciones lógicas AND entre las 3 variables identificadas, bastará con escoger los casos de prueba en los que las tres condiciones se evalúen a verdadero y falso simultáneamente (en esas situaciones todas las condiciones son dominantes, es decir, influyen en el resultado de la operación lógica). Esto se debe a que una operación AND es verdadera sólo cuando todos sus operandos lo son; y falsa cuando alguno lo es. En resumen, necesitamos dos pruebas por cada decisión, haciendo un total de **12 diferentes** como máximo.
+
+Aparece, de entre todas las opciones, el siguiente test suite (cada decisión viene representada por una pareja de pruebas colocadas en orden):
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
+| :-: | :-: | :-: | :-: |
+|1º|15|false|false|
+|2º|25|true|true|
+|3º|15|false|true|
+|4º|25|true|false|
+|5º|25|true|false| ---
+|6º|70|false|true|
+|7º|25|true|true| ---
+|8º|70|false|false|
+|9º|70|true|false|
+|10º|25|false|true|
+|11º|70|true|true|
+|12º|25|false|false|
+
+Este test suite podría reducir la cantidad de pruebas que comprende porque la 5º es idéntica a la 4º y la 7º a la 2º (pueden eliminarse). El resultado final es:
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
+| :-: | :-: | :-: | :-: |
+|1º|15|false|false|
+|2º|25|true|true|
+|3º|15|false|true|
+|4º|25|true|false|
+|5º|70|false|true|
+|6º|70|false|false|
+|7º|70|true|false|
+|8º|25|false|true|
+|9º|70|true|true|
+|10º|25|false|false|
