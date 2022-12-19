@@ -73,31 +73,46 @@ Con este nivel de cobertura, la cantidad de pruebas necesarias vendrá determina
 
 |*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
 | :-: | :-: | :-: | :-: |
-|1|-4|true|true|
-|2|-4|false|false|
-|3|15|true|false|
-|4|15|false|true|
-|5|23|true|false|
-|6|23|false|true|
-|7|70|true|false|
-|8|70|false|true|
-|9|0|true|false|
-|10|0|false|true|
-|11|18|true|false|
-|12|18|false|true|
-|13|25|true|false|
-|14|25|false|true|
-|15|-1|true|false|
-|16|-1|false|true|
-|17|1|true|false|
-|18|1|false|true|
-|19|17|true|false|
-|20|17|false|true|
-|21|19|true|false|
-|22|19|false|true|
-|23|24|true|false|
-|24|24|false|true|
-|25|26|true|false|
-|26|26|false|true|
+|1º|-4|true|true|
+|2º|-4|false|false|
+|3º|15|true|false|
+|4º|15|false|true|
+|5º|23|true|false|
+|6º|23|false|true|
+|7º|70|true|false|
+|8º|70|false|true|
+|9º|0|true|false|
+|10º|0|false|true|
+|11º|18|true|false|
+|12º|18|false|true|
+|13º|25|true|false|
+|14º|25|false|true|
+|15º|-1|true|false|
+|16º|-1|false|true|
+|17º|1|true|false|
+|18º|1|false|true|
+|19º|17|true|false|
+|20º|17|false|true|
+|21º|19|true|false|
+|22º|19|false|true|
+|23º|24|true|false|
+|24º|24|false|true|
+|25º|26|true|false|
+|26º|26|false|true|
 
 Con este conjunto de pruebas, se habría utilizado todo par de valores entre las variables **edad** y **trabaja** junto con los de **edad** e **independizado** 1 vez. Por otro lado, las parejas (true, true) y (false, false) entre las variables **trabaja** e **independizado** serían usadas una única vez; pero las otras dos, es decir, (true, false) y (false, true) serán empleadas 12 veces cada una. 
+
+# 7. Conjunto de pruebas para la cobertura ***de decisiones*** 
+
+Como este nivel de cobertura se alcanza cuando todo conjunto de condiciones encontrado en el fragmento de código estudiado se evalúa a **true** y **false**, basta con seleccionar dos casos de prueba (cada uno devolviendo uno de esos valores) para cada bloque condicional que existente. Por tanto, al haberse definido 6 de ellos, habrá (6 x 2) **12 pruebas** como máximo. Sin embargo, debido a que el método pedido se fundamenta en 6 bloques condicionales, basados en operaciones lógicas AND entre los valores representados por las tres variables identificadas, y como entre una decisión impar y su posterior sólo cambia la evaluación de una variable (ocurre de la 1º a la 2º, de la 3º a la 4º y de la 5º a la 6º); únicamente serían estríctamente necesarias 6 pruebas (la prueba que hace verdadera la decisión impar hace lo opuesto para la par y viceversa). 
+
+Aparece, de entre todas las opciones, el siguiente test suite:
+|*NÚMERO*|*EDAD*|*TRABAJA*|*INDEPENDIZADO*|
+| :-: | :-: | :-: | :-: |
+|1º|15|false|false|
+|2º|15|false|true|
+|3º|25|true|false|
+|4º|25|true|true|
+|5º|70|true|false|
+|6º|70|true|true|
+
