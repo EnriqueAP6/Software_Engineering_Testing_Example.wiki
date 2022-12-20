@@ -15,3 +15,20 @@ Por otro lado, también la falta de cobertura de ramas expresada por este análi
 ![3](https://user-images.githubusercontent.com/114253298/208720806-2f5ef715-5ff3-4559-8ec3-6a2dd877cdde.png)
 ![4](https://user-images.githubusercontent.com/114253298/208720821-74a80a21-f73a-4ec8-bcba-6c5c322aa88c.png)
 ![5](https://user-images.githubusercontent.com/114253298/208720834-d3ffb597-e8a5-44fd-a3c5-5e7935523e66.png)
+
+
+# Informe breve a modo de resumen
+
+ la selección de
+casos de prueba y la definición de los valores de prueba y la estrategia
+que habéis seguido. El informe debería describir todos los tests que
+fallaron y la solución que hicisteis en vuestro código para acabar
+pasando dichos tests
+
+Para la obtención de los resultados anteriores, nos fue de inmensa ayuda el haber realizado anteriormente la parte teórica del trabajo. 
+Salvo para la clase **ExcepcionEdadNoValida** (por resultar trivial y testeada de forma indirecta en paralelo con otras pruebas), se desarrollo una clase destinada al testing de cada una de las demás :
+
+* Para **CuentaBancaria**: Escogimos aquellas pruebas que garantizan la **cobertura modificada de condiciones/decisiones** para su único método **devuelveTipoCuenta()** (las 6 definidas en la otra hoja de testing teórico). Por tanto, los valores de prueba seleccionados hacen que en cada una se verifique una condición definida dentro.
+* Para **Cliente**: Se construyeron pruebas para comprobar el correcto funcionamiento de cada uno de los métodos que contiene, incluido el constructor. Cabe destacar que del método **get_Edad()**, surgieron 2 pruebas en lugar de una única, debido a que tenía que comprobarse si ante edades negativas se lanzaba una excepción. Así, sin contar el caso anterior, los valores de prueba seleccionados en esta clase fueron utilizados sin ningún criterio especial más que la aleatoriedad (al tratarse de getters y setters nos valía cualquiera).
+* Para **Main**: Por lo simple que es esta clase, bastó con la implementación de dos casos de prueba, uno para el propio constructor y el último para el método **main()**, encargado de lanzar el método pedido por el enunciado y pasarle como argumento una instancia de clase Cliente. En el primer caso no se necesita ningún argumento o valor de prueba, y en el segundo sólo un array de cadenas de caracteres que terminó siendo definido como nulo al ser indiferente para el desarrollo de la ejecución.
+
