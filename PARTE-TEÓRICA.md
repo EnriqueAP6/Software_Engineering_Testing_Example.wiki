@@ -1,6 +1,5 @@
-# RESOLUCIÓN DEL PROBLEMA
 
-## 1. Pseudocódigo del método identificado
+# 1. Pseudocódigo del método identificado
       
     algoritmo String devuelveTipoCuenta (Cliente cliente, int edad, boolean trabaja, boolean independizado)
     {
@@ -26,13 +25,13 @@
     }
 
 
-## 2. Variables a tener en cuenta
+# 2. Variables a tener en cuenta
 
 * **edad**: Representa los años que tendrá o se le asignarán a la instancia de clase Cliente también introducida como parámetro del método estudiado.
 * **trabaja**: Definirá mediante un valor booleano (verdadero o falso) si la instancia de clase Cliente también introducida como parámetro del método estudiado ha superado la etapa académica y entrado al mundo laboral para alguna empresa.
 * **independizado**: A través de otro valor booleano, hará visible si la instancia de clase Cliente también introducida como parámetro del método estudiado continúa conviviendo con sus progenitores o lo hace de forma independiente a ellos.
 
-## 3. Valores de prueba para las variables anteriores
+# 3. Valores de prueba para las variables anteriores
 
 |**PARÁMETRO**|**CLASES DE EQUIVALENCIA**|**VALORES SELECCIONADOS DE CLASES DE EQUIVALENCIA**|**VALORES LÍMITE (VARIANTE LIGERA)**|**VALORES LÍMITE (VARIANTE PESADA)**|**VALORES SELECCIONADOS POR CONJETURA DE ERRORES**|
 | :-: | :-: | :-: | :-: | :-: | :-: |
