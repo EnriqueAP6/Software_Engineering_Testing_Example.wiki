@@ -45,9 +45,9 @@ En ese caso,  los **puntos 2, 3 y 5** se pasarán por alto por los siguientes mo
 
 # 5. Asignación a cada desarrollador de las tareas que suponen los cambios previstos
 
-Los miembros de esta pareja hemos acordado repartirnos los cambios a realizar según su tipo. De esa manera, los cambios correctivos serán realizados por Enrique Albalate Prieto y los perfectivos por Álvaro García Caballero.
+Los miembros de esta pareja hemos acordado repartirnos los cambios a realizar según su tipo. De esa manera, los **cambios correctivos serán realizados por Enrique Albalate Prieto** y los **perfectivos por Álvaro García Caballero**.
 
-La asignación de las tareas a cumplir no se corresponde uno a uno con los puntos definidos en la elicitación de cambios propuestos, quedando establecidas así:
+La **asignación** de las tareas a cumplir no se corresponde uno a uno con los puntos definidos en la elicitación de cambios propuestos, quedando establecidas así:
 * [Punto 1 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/1) 
 * [Punto 2 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/2)
 * [Punto 3 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/3)
@@ -55,4 +55,16 @@ La asignación de las tareas a cumplir no se corresponde uno a uno con los punto
 * [Punto 1 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/5)
 * [Punto 4 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/6)
 
+# 6. Plan de mantenimiento 
 
+Tal como fue descrito con anterioridad, todos los cambios que deben producirse en el proyecto para completar el trabajo de mantenimiento encomendado no nos ocuparán durante demasiado tiempo. Después de comprobar las zonas del código que deberán sufrir una alteración, estimamos que no se dedicará más de 15-20 minutos a una tarea específica. Esto hace viable la idea de concluir con esta práctica en unas cuantas horas de desempeño.
+
+Durante ese tiempo, se harán **commits** de cada uno de los cambios materializados por la persona encargada, así que los 4 primeros tendrán la autoría de Enrique Albalate Prieto y los 2 restantes de Álvaro García Caballero. Se realizarán de **forma secuencial y ordenada** para evitar posibles conflictos entre retoques. 
+
+# 7. Aprobación del plan de mantenimiento
+
+Teniendo en cuenta el plan expuesto y las situaciones personales de los dos integrantes de la pareja, el proceso de mantenimiento comenzará el día **21/12/2022** y concluirá esa misma fecha si las previsiones de coste temporal por tarea son acertadas.
+
+# 8. Informe de ejecución del plan de mantenimiento
+
+Con el objetivo de cumplir con el plan de forma controlada, se creará una **rama del repositorio denominada "Mantenimiento"** a partir del proyecto testeado previamente. Además, desde ella nacerán **otras 6 ramas** que servirán para añadir los conjuntos de cambios representados en los respectivos **issues** asignados. 
