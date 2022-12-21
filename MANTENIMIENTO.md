@@ -71,5 +71,63 @@ Con el objetivo de cumplir con el plan de forma controlada, se creará una **ram
 
 # 9. Valoración del resultado de los cambios
 
+## Issue 1
+* Antes del cambio:
+![problema_issue1](https://user-images.githubusercontent.com/114253298/209021607-c754a093-588c-4f1c-9ddb-2fd7f56ec1b3.png)
+* Después del cambio:
+![resultado_Issue1](https://user-images.githubusercontent.com/114253298/209021653-5b786442-fbc3-470e-8769-92141344e9fc.png)
+En este caso, más que eliminarse el aviso se generan otros dos relativos al nuevo constructor añadido.
+
+## Issue 2
+
+* Antes del cambio:
+![problema_Issue2](https://user-images.githubusercontent.com/114253298/209021974-872afb8d-01af-40f6-bc9d-95b9ad0c712b.png)
+
+* Después del cambio:
+![resultado_Issue2](https://user-images.githubusercontent.com/114253298/209022001-0b2637b9-3687-42ff-8316-4283040fb33c.png)
+
+Como puede comprobarse, todos los avisos relacionados con este cambio desaparecen de forma correcta.
+
+## Issue 3
+
+* Antes del cambio:
+![problema_issue3](https://user-images.githubusercontent.com/114253298/209022311-a55c736f-0ab8-421a-ae69-b017c03b8f04.png)
+
+* Después del cambio:
+![resultado_issue3](https://user-images.githubusercontent.com/114253298/209022319-1e95b6e4-33e3-4a20-a25e-5ecb1f7f479b.png)
+
+También en este caso, el deshacernos del aviso hace que otro aparezca relacionado con la variable que aparecía en la sentencia suprimida.
+
+## Issue 4
+* Antes del cambio:
+![problema_issue4](https://user-images.githubusercontent.com/114253298/209022545-2549be4d-1879-4d5b-9673-015af4595936.png)
+
+* Después del cambio:
+![resultado_Issue4](https://user-images.githubusercontent.com/114253298/209022573-568c0934-c4cf-47f4-864d-bdab474404a2.png)
+
+Como puede comprobarse, todos los avisos relacionados con este cambio desaparecen de forma correcta.
+
+## Issue 5
+* Antes del cambio:
+![problema_issue5](https://user-images.githubusercontent.com/114253298/209022688-07e6db50-fec7-4490-902a-de195ce52a96.png)
+
+* Después del cambio:
+![resultados_issue5](https://user-images.githubusercontent.com/114253298/209022694-13e3560c-c361-46b5-97c5-0d90f468c3d2.png)
+
+Como puede comprobarse, todos los avisos relacionados con este cambio desaparecen de forma correcta.
+
+## Issue 6
+
+* Antes del cambio:
+![problema1_issue6](https://user-images.githubusercontent.com/114253298/209022761-cfd4c0e0-f255-444a-bdda-a1a9e3b5e8ed.png)
+![problema2_issue6](https://user-images.githubusercontent.com/114253298/209022779-e8bd45b2-b352-4257-a396-397763c926e7.png)
+
+
+* Después del cambio:
+![resultados1_issue6](https://user-images.githubusercontent.com/114253298/209022791-a3409292-37eb-4b3e-a858-733bbef88736.png)
+![resultados2_issue6](https://user-images.githubusercontent.com/114253298/209022803-089df3ed-9e7b-4442-96b5-68df02e70e09.png)
+
+Como puede comprobarse, todos los avisos relacionados con este cambio desaparecen de forma correcta.
+
 
 # 10. Comparativa entre el estado inicial y final
