@@ -11,8 +11,8 @@ Tras la ejecución y consulta de los análisis generados por las herramientas PM
 
 
 **CAMBIOS PERFECTIVOS**
-1. Añadir documentación a todas las clases del proyecto.
-1. Emplear el modificador "final" para todos los argumentos de los setters de la clase Cliente y del constructor de la clase ExcepcionEdadNoValida (además de ciertas variables de las otras dos clases restantes, Main y CuentaBancaria). **RECHAZAR**
+1. Añadir documentación a todas las clases del proyecto. **RECHAZAR**
+1. Emplear el modificador "final" para todos los argumentos de los setters de la clase Cliente y del constructor de la clase ExcepcionEdadNoValida (además de ciertas variables de las otras dos clases restantes, Main y CuentaBancaria). 
 1. Renombrar el nombre del paquete en el que se encuentran las clases utilizando caracteres estándar como ^[a-z]+(\.[a-z][a-z0-9]*)*$. **RECHAZAR**
 1. Renombrar el nombre de los getters y setters de la clase Cliente para que no contengan el caracter "_", el de todos los getters que devuelvan valores booleanos desde "getX()" a "isX()"; y el nombre de la clase Main hacia uno más largo.
 1. Acortar líneas con una longitud superior a 80 caracteres (ejemplo: línea 9 de la clase Cliente o línea 15 de la clase CuentaBancaria) junto con la eliminación de cualquier tabulación innecesaria después de un caracter no blanco antes del salto de línea.  **RECHAZAR**
@@ -37,8 +37,8 @@ Después de debatirlo, llegamos a la conclusión de que, por su propia naturalez
 
 Este análisis debe comenzarse diciendo que cualquiera de los cambios a realizar tras su exploración no resultarán excesivamente complejos, aunque diferirán en tiempo requerido y ganancia o mejora del proyecto retornada. Por esa misma razón, todo cambio correctivo se pondrá en práctica sin excepción, algo que no puede afirmarse sobre los perfectivos.
 
-En ese caso,  los **puntos 2, 3 y 5** se pasarán por alto por los siguientes motivos:
-* Punto 2: Las herramientas sugieren el uso del modificador final en los parámetros de los getters de la clase cliente junto con algún otro de las demás clases que forman el sistema. Sin embargo, no logramos ver la utilidad de esta modificación y pensamos incluso que puede deberse a un malentendido por parte de ellas.
+En ese caso,  los **puntos 1, 3 y 5** se pasarán por alto por los siguientes motivos:
+* Punto 1: Las herramientas sugieren la documentación tanto de paquetes como de métodos y variables. Sin embargo, tras la investigación acerca de las diferentes formas que esto podía llevarse a cabo y la duda de cuál de ellas emplear para hacer desaparecer los avisos de error, pensamos que esta tarea no es viable temporalmente para el corto plazo del que disponemos antes de la entrega del proyecto.
 * Punto 3: A pesar de que la realización de un renombrado del paquete al que pertenecen todas las clases es una acción trivial y veloz, consideramos apropiado mantener la especificación del grupo y el artefacto en él. Es por ello que no se tendrá en cuenta a la hora de confeccionar el plan de mantenimiento.
 * Punto 5: Por último, también se rechazará la supresión de tabulaciones innecesarias o el acortamiento de sentencias porque su búsqueda puede llegar a ser costosa en comparación con el casi nulo beneficio como resultado. La mayor parte del código marcadas por contar con caracteres excesivos está formado por las decisiones de los bloques condicionales que construyen el método pedido dentro de la clase CuentaBancaria; y estas se ven más claramente así que desplegadas a lo largo de varias líneas.
 
@@ -47,12 +47,12 @@ En ese caso,  los **puntos 2, 3 y 5** se pasarán por alto por los siguientes mo
 
 Los miembros de esta pareja hemos acordado repartirnos los cambios a realizar según su tipo. De esa manera, los **cambios correctivos serán realizados por Enrique Albalate Prieto** y los **perfectivos por Álvaro García Caballero**.
 
-La **asignación** de las tareas a cumplir no se corresponde uno a uno con los puntos definidos en la elicitación de cambios propuestos, quedando establecidas así:
+La **asignación** de las tareas a cumplir no se corresponde uno a uno con los puntos definidos en la elicitación de cambios propuestos, quedando establecidas así **(deberán cumplirse en este mismo orden)**:
 * [Punto 1 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/1) 
 * [Punto 2 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/2)
 * [Punto 3 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/3)
 * [Puntos 4 y 5 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/4)
-* [Punto 1 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/5)
+* [Punto 2 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/5)
 * [Punto 4 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/6)
 
 # 6. Plan de mantenimiento 
