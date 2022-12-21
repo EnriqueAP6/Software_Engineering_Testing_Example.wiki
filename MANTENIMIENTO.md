@@ -45,5 +45,14 @@ En ese caso,  los **puntos 2, 3 y 5** se pasarán por alto por los siguientes mo
 
 # 5. Asignación a cada desarrollador de las tareas que suponen los cambios previstos
 
+Los miembros de esta pareja hemos acordado repartirnos los cambios a realizar según su tipo. De esa manera, los cambios correctivos serán realizados por Enrique Albalate Prieto y los perfectivos por Álvaro García Caballero.
+
+La asignación de las tareas a cumplir no se corresponde uno a uno con los puntos definidos en la elicitación de cambios propuestos, quedando establecidas así:
+* [Punto 1 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/1) 
+* [Punto 2 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/2)
+* [Punto 3 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/3)
+* [Puntos 4 y 5 cambios correctivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/4)
+* [Punto 1 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/5)
+* [Punto 4 cambios perfectivos](https://github.com/EnriqueAP6/-ISO2-2022-B05-P3/issues/6)
 
 
