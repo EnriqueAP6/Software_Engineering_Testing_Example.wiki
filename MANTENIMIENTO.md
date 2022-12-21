@@ -68,3 +68,5 @@ Teniendo en cuenta el plan expuesto y las situaciones personales de los dos inte
 # 8. Informe de ejecución del plan de mantenimiento
 
 Con el objetivo de cumplir con el plan de forma controlada, se creará una **rama del repositorio denominada "Mantenimiento"** a partir del proyecto testeado previamente. Además, desde ella nacerán **otras 6 ramas** que servirán para añadir los conjuntos de cambios representados en los respectivos **issues** asignados (llevarán el número de issue determinado). 
+
+# 9. Valoración del resultado de los cambios
