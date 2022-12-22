@@ -142,11 +142,19 @@ Este test suite podría reducir la cantidad de pruebas que comprende porque la 5
 |2º|25|true|true|1 y 4|false y true|
 |3º|15|false|true|2|true|
 |4º|25|true|false|2 y 3|false y true|
-|6º|70|false|true|3|false|
-|8º|70|false|false|4|false|
-|9º|70|true|false|5|true|
-|10º|25|false|true|5|false|
-|11º|70|true|true|6|true|
-|12º|25|false|false|6|false|
+|5º|70|false|true|3|false|
+|6º|70|false|false|4|false|
+|7º|70|true|false|5|true|
+|8º|25|false|true|5|false|
+|9º|70|true|true|6|true|
+|10º|25|false|false|6|false|
 
 # 9. Comentario sobre los resultados del apartado 4, 5 y 6
+
+Como fue explicado en el punto 4, podrían realizarse todas las combinaciones de valores prueba para las variables identificadas con un total de 52 tests diferentes. No obstante, llevar a cabo tal cantidad de ellos no sería la opción óptima. Esto se debe a que a pesar de conseguir una cobertura total en el programa sometido al Testing, el coste temporal y espacial de la solución no saldría a cuenta.
+
+Existen por tanto, otras alternativas para conseguir semejantes resultados con un esfuerzo menor (cobra importancia aquí el ideal **minimax**). Por un lado, con la estrategia orientada a conseguir la cobertura ***each use***, requerimos la implantación de 13 pruebas (marcadas por el gran número de valores a probar de la variable edad); mientras que por otro, para lograr la cobertura ***pairwise***, son necesarias el doble de ellas. 
+
+Es lógico pensar que estas dos últimas estrategias sean menos fiables que la primera en términos de cobertura frente a fallos debido a que cuentan con menos pruebas a introducir al proyecto; pero existe también la posibilidad de que, debido a la naturaleza (en función de las clases de equivalencia y del propio código a testear) de los valores de las variables identificadas, algunas pruebas posean iguales efectos y consecuencias que otras, apareciendo la redundancia. 
+
+Finalmente, a modo de conclusión sería bueno dejar claro que no por realizar mayor esfuerzo y cantidad de casos de prueba en un proyecto, se producirá una paralela reducción de la tasa de fallos del sistema. Es necesario emplear técnicas ingenieriles que garanticen lo segundo, minimizando de paso lo primero.
