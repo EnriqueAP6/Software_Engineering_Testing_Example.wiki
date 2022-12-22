@@ -63,7 +63,7 @@ Durante ese tiempo, se harán **commits** de cada uno de los cambios materializa
 
 # 7. Aprobación del plan de mantenimiento
 
-Teniendo en cuenta el plan expuesto y las situaciones personales de los dos integrantes de la pareja, el proceso de mantenimiento comenzará el día **21/12/2022** y concluirá esa misma fecha si las previsiones de coste temporal por tarea son acertadas.
+Teniendo en cuenta el plan expuesto y las situaciones personales de los dos integrantes de la pareja, el proceso de mantenimiento comenzará el día **21/12/2022** y concluirá esa misma fecha si las previsiones de coste temporal por tarea son acertadas. Para darnos cierto descanso tras las modificaciones, se realizará la release final del proyecto al día siguiente **(22/12/2022)**, coincidiendo con el límite establecido para la entrega de la práctica.
 
 # 8. Informe de ejecución del plan de mantenimiento
 
