@@ -131,3 +131,10 @@ Como puede comprobarse, todos los avisos relacionados con este cambio desaparece
 
 
 # 10. Comparativa entre el estado inicial y final
+
+**Como era de esperar, tras la implementación de cada uno de los cambios se ha reducido a cantidad de errores detectados a aquellos relacionados con cuestiones que fueron rechazadas de modificar**. 
+
+Entre ellas destacan las recomendaciones de evitar el uso de mayúsculas para el nombre de los paquetes del proyecto, la eliminación de constructores vacíos (surgida de la introducción de un cambio correctivo anterior), la ausencia de documentación (que hubiera imposibilitado la entrega del código a tiempo) o la supuesta necesidad de establecer la clase Principal como abstracta.
+![estado_final](https://user-images.githubusercontent.com/114253298/209103031-4e5a8f46-e313-46e8-8c93-7fe0abb47c50.png)
+
+
